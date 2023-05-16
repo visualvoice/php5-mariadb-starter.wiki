@@ -4,9 +4,9 @@ Welcome to the php5-mariadb-starter wiki!
 - is made for developers who need a way to locally develop and test legacy PHP applications build on PHP5
 - uses Docker to easily configure and manage your development environment 
 - uses Dev Containers to keep your machine clean and clutter-free
-- is designed to support one domain with many subdomains using nginx
-- uses a mariadb database with PHPMyAdmin as an admin panel
-- is pre-configured with XDebug to easily step through your code as it runs
+- is designed to support one domain with many subdomains using NGINX
+- uses a MariaDB database with PHPMyAdmin as an admin panel
+- is pre-configured with Xdebug to easily step through your code as it runs
 - maintains bash history in the Dev Container
 
 ***
