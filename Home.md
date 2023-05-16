@@ -1,18 +1,5 @@
 Welcome to the php5-mariadb-starter wiki!
 
-## Prerequisites
-- [VSCode](https://code.visualstudio.com/download)
-- [Docker Desktop](https://www.docker.com/products/docker-desktop/)
-- [GitHub Account](https://github.com/join)
-
-### This starter...
-- is made for developers who need a way to locally develop and test legacy PHP applications build on PHP5
-- uses Docker to easily configure and manage your development environment 
-- uses devcontainers to keep your machine clean and clutter-free
-- is designed to support one domain with many subdomains using nginx
-- uses a mariadb database with PHPMyAdmin as an admin panel
-- is pre-configured with XDebug to easily step through your code as it runs
-
 ***
 
 ** P.S. **
