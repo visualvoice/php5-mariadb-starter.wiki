@@ -1,6 +1,7 @@
 Welcome to the php5-mariadb-starter wiki!
 
-*Tools Used*
+**Tools Used**
+
 PHP 5
 PHP Intelephense
 MariaDB
