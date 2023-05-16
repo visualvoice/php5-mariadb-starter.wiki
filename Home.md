@@ -1,16 +1,15 @@
 Welcome to the php5-mariadb-starter wiki!
 
 **Tools Used**
-
-PHP 5
-PHP Intelephense
-MariaDB
-Nginx
-PHPMyAdmin
-XDebug
-PHPDebug
-Docker
-VSCode DevContainer
+- PHP 5
+- PHP Intelephense
+- MariaDB
+- Nginx
+- PHPMyAdmin
+- XDebug
+- PHPDebug
+- Docker
+- VSCode DevContainer
 
 ## Prerequisites
 - [VSCode](https://code.visualstudio.com/download)
