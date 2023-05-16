@@ -1,5 +1,16 @@
 Welcome to the php5-mariadb-starter wiki!
 
+### Tools Used
+PHP 5
+PHP Intelephense
+MariaDB
+Nginx
+PHPMyAdmin
+XDebug
+PHPDebug
+Docker
+VSCode DevContainer
+
 ## Prerequisites
 - [VSCode](https://code.visualstudio.com/download)
 - [Docker Desktop](https://www.docker.com/products/docker-desktop/)
@@ -12,17 +23,6 @@ Welcome to the php5-mariadb-starter wiki!
 - is designed to support one domain with many subdomains using nginx
 - uses a mariadb database with PHPMyAdmin as an admin panel
 - is pre-configured with XDebug to easily step through your code as it runs
-
-### Tools Used
-PHP 5
-PHP Intelephense
-MariaDB
-Nginx
-PHPMyAdmin
-XDebug
-PHPDebug
-Docker
-VSCode DevContainer
 
 ***
 
