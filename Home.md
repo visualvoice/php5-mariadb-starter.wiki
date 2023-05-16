@@ -3,7 +3,7 @@ Welcome to the php5-mariadb-starter wiki!
 ## Prerequisites
 - [VSCode](https://code.visualstudio.com/download)
 - [Docker Desktop](https://www.docker.com/products/docker-desktop/)
-- a [GitHub](https://github.com/join) account
+- [GitHub Account](https://github.com/join)
 
 ### This starter...
 - is made for developers who need a way to locally develop and test legacy PHP applications build on PHP5
