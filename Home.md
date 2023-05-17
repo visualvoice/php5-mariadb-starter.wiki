@@ -7,7 +7,7 @@ Go to [Getting Started](https://github.com/visualvoice/php5-mariadb-starter/wiki
 - uses Docker to easily configure and manage your development environment 
 - uses Dev Containers to keep your machine clean and clutter-free
 - designed to support one domain with many subdomains using NGINX
-- uses a MariaDB database with PHPMyAdmin as an admin panel
+- uses a MariaDB database with phpMyAdmin as an admin panel
 - pre-configured with Xdebug to easily step through your code as it runs
 - maintains bash history in the Dev Container
 
