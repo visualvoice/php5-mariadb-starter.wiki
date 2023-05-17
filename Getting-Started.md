@@ -22,12 +22,18 @@ A fork is a new repository that shares code and visibility settings with the ori
 ### Fork the Repository
 
 1. On GitHub.com, navigate to the [visualvoice/php5-mariadb-starter](https://github.com/visualvoice/php5-mariadb-starter) repository.
+
 2. In the top-right corner of the page, click Fork.
 <img width="1120" alt="Screen Shot 2023-05-16 at 5 09 40 PM" src="https://github.com/visualvoice/php5-mariadb-starter/assets/72936296/e626ba6d-3a65-498a-85ee-214270e9449a">
+
 3. Under "Owner," select the dropdown menu and click an owner for the forked repository.
+
 4. By default, the repository created from a fork is named the same as its upstream repository. Optionally, you can give the repository a unique name in the "Repository name" field.
+
 5. Optionally, in the "Description" field, type a description for the repository that will be created from this fork.
+
 6. Optionally, it is recommended that you select Copy the DEFAULT branch only.
+
 7. Click Create fork.
 
 ### Clone the repository 
