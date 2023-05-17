@@ -1,4 +1,11 @@
 ## Opening the Site
+Now that you have your Dev Container running, you can navigate to the test sites included in the starter. Navigate to [site.localhost](http://site.localhost/) to view the main domain in the project.
+
+<img width="955" alt="Screen Shot 2023-05-17 at 9 36 26 AM" src="https://github.com/visualvoice/php5-mariadb-starter/assets/72936296/2283e58c-e7a9-4a31-8e60-bacdca10f93e">
+
+Navigate to [test.site.localhost](http://test.site.localhost/) to view the subdomain in the project.
+
+<img width="953" alt="Screen Shot 2023-05-17 at 9 38 42 AM" src="https://github.com/visualvoice/php5-mariadb-starter/assets/72936296/be2a1fb7-9ce8-4fe4-a162-b17243ceddda">
 
 ## Creating New Sites and Subdomains
 
