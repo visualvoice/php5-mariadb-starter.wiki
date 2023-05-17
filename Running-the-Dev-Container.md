@@ -41,4 +41,4 @@ Now, you should see the banner in the bottom right hand corner has changed to bl
 <br />
 
 ### Next Steps 
-Now, learn about [Developing Inside the Dev Container](https://github.com/visualvoice/php5-mariadb-starter/wiki/Developing-Inside-the-Dev-Container)
+Now, learn about [Opening the Sites in the Browser](https://github.com/visualvoice/php5-mariadb-starter/wiki/Opening-the-Sites-in-the-Browser)
