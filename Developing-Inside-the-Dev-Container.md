@@ -7,15 +7,13 @@ Navigate to [test.site.localhost](http://test.site.localhost/) in a browser to v
 
 <img width="953" alt="Screen Shot 2023-05-17 at 9 38 42 AM" src="https://github.com/visualvoice/php5-mariadb-starter/assets/72936296/be2a1fb7-9ce8-4fe4-a162-b17243ceddda">
 
-## Creating New Sites and Subdomains
-
 ## Using the Database Admin Panel
 Navigate to [dbadmin.localhost](http://dbadmin.localhost/) in a browser. Here you will see the PHPMyAdmin dashboard. 
 
 <img width="1357" alt="Screen Shot 2023-05-17 at 9 42 40 AM" src="https://github.com/visualvoice/php5-mariadb-starter/assets/72936296/edfaf70e-9e95-459a-acf8-53c8ed74ab63">
 
 ## Review
-Now you know how to create new sites and navigate to them on your local machine!
+Now you know how to navigate to the sites on your local machine!
 
 ### Next Steps
 Now, learn about how to [Debugging Inside the Dev Container](https://github.com/visualvoice/php5-mariadb-starter/wiki/Debugging-Inside-the-Dev-Container)
