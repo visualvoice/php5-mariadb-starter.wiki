@@ -2,7 +2,9 @@
 
 ## Creating New Sites and Subdomains
 
-## Debugging
-This starter comes out-of-the-box with PHPDebug and XDebug 2 enabled and installed. 
+## Using the Database Admin Panel
 
 ## Review
+
+### Next Steps
+Now, learn about how to [Debugging Inside the Dev Container]()
