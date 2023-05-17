@@ -1,11 +1,15 @@
 ## Prerequisites
-- [VSCode](https://code.visualstudio.com/download)
-- [Docker Desktop](https://www.docker.com/products/docker-desktop/)
-- [GitHub Account](https://github.com/join)
+1. [GitHub Account](https://github.com/join)
+2. [Docker Desktop](https://www.docker.com/products/docker-desktop/)
+3. [VSCode](https://code.visualstudio.com/download)
+4. [Dev Containers](https://code.visualstudio.com/docs/devcontainers/containers) VSCode Extension
+    
+    You can browse and install extensions from within VS Code. Bring up the Extensions view by clicking on the Extensions icon in the Activity Bar on the side of VS Code. Search for Dev Containers and install the extension by selecting the Install button. This is all you need to do for this step at this time.
+<img width="1344" alt="Screen Shot 2023-05-17 at 8 34 57 AM" src="https://github.com/visualvoice/php5-mariadb-starter/assets/72936296/e6fe0fba-b34c-40c6-b77d-a00f20487d02">
 
 <br />
 
-## Prerequisites for Using GiHub Repository in Dev Container 
+## Prerequisites for Using GitHub Repository in Dev Container 
 
 In order to push to GitHub from inside the Dev Container, we'll need to add your SSH key to VSCode before spinning up any containers. 
 
