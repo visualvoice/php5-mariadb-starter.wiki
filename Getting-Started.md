@@ -67,9 +67,9 @@ Right now, you have a fork of the php5-mariadb-starter repository, but you do no
 <img width="679" alt="Screen Shot 2023-05-16 at 10 23 35 PM" src="https://github.com/visualvoice/php5-mariadb-starter/assets/72936296/008e2098-3d98-4d4f-9b23-e90d9ff3b37c">
 <br /><br />
 
-5. Change the current working directory to the location where you want the cloned directory.
+5. Change the current working directory to the location where you want the cloned directory. If you are placing this repository in a folder that is not `visual-voice`, please take note that you will have to modify one line of code before successfully opening the Dev Container. This will be elaborated later in the walkthrough. 
 ```
-$ cd localhost
+$ cd visual-voice
 ```
 
 <br />
@@ -83,7 +83,7 @@ $ git clone git@github.com:YOUR-USERNAME/my-php5-mariadb-starter.git
 
 7. Press Enter. Your local clone will be created.
 ```
-$ git clone https://github.com/YOUR-USERNAME/Spoon-Knife
+$ git clone git@github.com:YOUR-USERNAME/my-php5-mariadb-starter.git
 > Cloning into 'my-php5-mariadb-starter'...
 > remote: Enumerating objects: 243, done.
 > remote: Counting objects: 100% (243/243), done.
