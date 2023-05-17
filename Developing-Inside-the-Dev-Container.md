@@ -15,6 +15,7 @@ Navigate to [dbadmin.localhost](http://dbadmin.localhost/) in a browser. Here yo
 <img width="1357" alt="Screen Shot 2023-05-17 at 9 42 40 AM" src="https://github.com/visualvoice/php5-mariadb-starter/assets/72936296/edfaf70e-9e95-459a-acf8-53c8ed74ab63">
 
 ## Review
+Now you know how to navigate to the sites on your local machine!
 
 ### Next Steps
 Now, learn about how to [Debugging Inside the Dev Container]()
