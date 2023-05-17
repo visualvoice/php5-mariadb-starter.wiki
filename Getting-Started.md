@@ -72,3 +72,9 @@ $ git clone https://github.com/YOUR-USERNAME/Spoon-Knife
 > Receiving objects: 100% (243/243), 4.93 MiB | 2.74 MiB/s, done.
 > Resolving deltas: 100% (136/136), done.
 ```
+
+## Review
+Now, you should have a remote repository forked from php5-mariadb-starter and a local clone of that remote repository. 
+
+### Next Steps
+Move on to the next page! 
