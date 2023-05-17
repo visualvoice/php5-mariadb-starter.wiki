@@ -1,5 +1,7 @@
 Welcome to the php5-mariadb-starter wiki!
 
+Go to [Getting Started](https://github.com/visualvoice/php5-mariadb-starter/wiki/Getting-Started) to start developing inside of a Dev Container!
+
 ### About this starter...
 - made for developers who need a way to locally develop and test legacy PHP applications build on PHP5
 - uses Docker to easily configure and manage your development environment 
