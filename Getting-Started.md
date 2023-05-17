@@ -3,6 +3,8 @@
 - [Docker Desktop](https://www.docker.com/products/docker-desktop/)
 - [GitHub Account](https://github.com/join)
 
+<br />
+
 ## Prerequisites for Using GiHub Repository in Dev Container 
 
 In order to push to GitHub from inside the Dev Container, we'll need to add your SSH key to VSCode before spinning up any containers. 
@@ -15,16 +17,22 @@ In order to push to GitHub from inside the Dev Container, we'll need to add your
 
 Now, if you run `ssh-add -l` from any terminal, you will see your SSH Key Identity. This allows us to push to our GitHub repositories from the Dev Containers. 
 
+<br />
+
 ## Getting the Code on your Machine
 
 A fork is a new repository that shares code and visibility settings with the original “upstream” repository. Forks are often used to iterate on ideas or changes before they are proposed back to the upstream repository, such as in open source projects or when a user does not have write access to the upstream repository. For more information, see "[Working with forks](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/working-with-forks)."
+
+<br />
 
 ### Fork the Repository
 
 1. On GitHub.com, navigate to the [visualvoice/php5-mariadb-starter](https://github.com/visualvoice/php5-mariadb-starter) repository.
 
 2. In the top-right corner of the page, click Fork.
+
 <img width="1120" alt="Screen Shot 2023-05-16 at 5 09 40 PM" src="https://github.com/visualvoice/php5-mariadb-starter/assets/72936296/e626ba6d-3a65-498a-85ee-214270e9449a">
+<br /><br />
 
 3. Under "Owner," select the dropdown menu and click an owner for the forked repository.
 
@@ -36,6 +44,8 @@ A fork is a new repository that shares code and visibility settings with the ori
 
 7. Click Create fork.
 
+<br />
+
 ### Clone the repository 
 Right now, you have a fork of the php5-mariadb-starter repository, but you do not have the files in that repository locally on your computer.
 
@@ -43,23 +53,29 @@ Right now, you have a fork of the php5-mariadb-starter repository, but you do no
 
 2. Above the list of files, click  Code.
 <img width="1120" alt="Screen Shot 2023-05-16 at 10 12 51 PM" src="https://github.com/visualvoice/php5-mariadb-starter/assets/72936296/4e6bf04e-a616-4bfa-a9bf-4fb66322f291">
+<br /><br />
 
 3. Copy the URL for the repository. To clone the repository using an SSH key, click SSH, then click the copy button. For more ways to clone, please see GitHub's [documentation](https://docs.github.com/en/get-started/quickstart/fork-a-repo#cloning-your-forked-repository).
 <img width="1123" alt="Screen Shot 2023-05-16 at 10 22 09 PM" src="https://github.com/visualvoice/php5-mariadb-starter/assets/72936296/5560f32d-c9a1-40f5-806c-d8d1707a60c6">
+<br /><br />
 
 4. Open a terminal on your computer. I use the Terminal App on Mac.
 <img width="679" alt="Screen Shot 2023-05-16 at 10 23 35 PM" src="https://github.com/visualvoice/php5-mariadb-starter/assets/72936296/008e2098-3d98-4d4f-9b23-e90d9ff3b37c">
-
+<br /><br />
 
 5. Change the current working directory to the location where you want the cloned directory.
 ```
 $ cd localhost
 ```
 
+<br />
+
 6. Type `git clone`, and then paste the URL you copied earlier. It will look like this, with your GitHub username instead of `YOUR-USERNAME`:
 ```
 $ git clone git@github.com:YOUR-USERNAME/my-php5-mariadb-starter.git
 ```
+
+<br />
 
 7. Press Enter. Your local clone will be created.
 ```
@@ -73,8 +89,12 @@ $ git clone https://github.com/YOUR-USERNAME/Spoon-Knife
 > Resolving deltas: 100% (136/136), done.
 ```
 
+<br />
+
 ## Review
 Now, you should have a remote repository forked from php5-mariadb-starter and a local clone of that remote repository. 
+
+<br />
 
 ### Next Steps
 Move on to the next page! 
