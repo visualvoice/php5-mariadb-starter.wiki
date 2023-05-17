@@ -1,6 +1,9 @@
 ## Prerequisites
 1. [GitHub Account](https://github.com/join)
 2. [Docker Desktop](https://www.docker.com/products/docker-desktop/)
+
+    Ensure Docker Desktop is open and running after you install it.
+
 3. [VSCode](https://code.visualstudio.com/download)
 4. [Dev Containers](https://code.visualstudio.com/docs/devcontainers/containers) VSCode Extension
     
