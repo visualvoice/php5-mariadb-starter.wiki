@@ -28,7 +28,7 @@ A fork is a new repository that shares code and visibility settings with the ori
 
 3. Under "Owner," select the dropdown menu and click an owner for the forked repository.
 
-4. By default, the repository created from a fork is named the same as its upstream repository. Optionally, you can give the repository a unique name in the "Repository name" field.
+4. By default, the repository created from a fork is named the same as its upstream repository. Optionally, you can give the repository a unique name in the "Repository name" field. For the purposes of this walkthrough, we will give our fork the name of my-php5-mariadb-starter.
 
 5. Optionally, in the "Description" field, type a description for the repository that will be created from this fork.
 
@@ -42,7 +42,33 @@ Right now, you have a fork of the php5-mariadb-starter repository, but you do no
 1. On GitHub.com, navigate to your fork of the php5-mariadb-starter repository.
 
 2. Above the list of files, click  Code.
+<img width="1120" alt="Screen Shot 2023-05-16 at 10 12 51 PM" src="https://github.com/visualvoice/php5-mariadb-starter/assets/72936296/4e6bf04e-a616-4bfa-a9bf-4fb66322f291">
+
+3. Copy the URL for the repository. To clone the repository using an SSH key, click SSH, then click the copy button. For more ways to clone, please see GitHub's [documentation](https://docs.github.com/en/get-started/quickstart/fork-a-repo#cloning-your-forked-repository).
+<img width="1123" alt="Screen Shot 2023-05-16 at 10 22 09 PM" src="https://github.com/visualvoice/php5-mariadb-starter/assets/72936296/5560f32d-c9a1-40f5-806c-d8d1707a60c6">
+
+4. Open a terminal on your computer. I use the Terminal App on Mac.
+<img width="679" alt="Screen Shot 2023-05-16 at 10 23 35 PM" src="https://github.com/visualvoice/php5-mariadb-starter/assets/72936296/008e2098-3d98-4d4f-9b23-e90d9ff3b37c">
 
 
+5. Change the current working directory to the location where you want the cloned directory.
+```
+$ cd localhost
+```
 
-### Sync Your Fork with the Upstream Repository
+6. Type `git clone`, and then paste the URL you copied earlier. It will look like this, with your GitHub username instead of `YOUR-USERNAME`:
+```
+$ git clone git@github.com:YOUR-USERNAME/my-php5-mariadb-starter.git
+```
+
+7. Press Enter. Your local clone will be created.
+```
+$ git clone https://github.com/YOUR-USERNAME/Spoon-Knife
+> Cloning into 'my-php5-mariadb-starter'...
+> remote: Enumerating objects: 243, done.
+> remote: Counting objects: 100% (243/243), done.
+> remote: Compressing objects: 100% (94/94), done.
+> remote: Total 243 (delta 136), reused 243 (delta 136), pack-reused 0
+> Receiving objects: 100% (243/243), 4.93 MiB | 2.74 MiB/s, done.
+> Resolving deltas: 100% (136/136), done.
+```
