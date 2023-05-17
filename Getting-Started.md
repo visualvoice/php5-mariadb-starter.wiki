@@ -39,4 +39,10 @@ A fork is a new repository that shares code and visibility settings with the ori
 ### Clone the repository 
 Right now, you have a fork of the php5-mariadb-starter repository, but you do not have the files in that repository locally on your computer.
 
+1. On GitHub.com, navigate to your fork of the php5-mariadb-starter repository.
+
+2. Above the list of files, click  Code.
+
+
+
 ### Sync Your Fork with the Upstream Repository
